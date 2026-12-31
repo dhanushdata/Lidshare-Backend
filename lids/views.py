@@ -13,5 +13,5 @@ def lid_list(request):
 
     return JsonResponse(
         {'error' : 'Method not allowed'},
-        ststus = 405,
+        status = 405,
     )
